@@ -80,7 +80,8 @@ works, not that every real bill will be read without a mistake. That is why the 
 - Real handwriting and crumpled paper are harder than the samples, and are not measured.
 - On Gemini's free plan, Google may use what is sent to improve its products. Do not send private bills on it.
 - The limit of 12 bills an hour for each visitor is kept in memory, so it starts again with the server and is
-  counted separately in each copy of the function on Vercel.
+  counted separately in each copy of the function on Vercel. The live site also has a Vercel firewall rule:
+  10 bills in 10 minutes for each address.
 - The product list is a made-up file. A real shop's list would come from its database.
 
 Built with React, TypeScript, Express and Gemini, with Claude Code as my coding assistant.

@@ -21,7 +21,11 @@ export async function readFile(file: File): Promise<ReadResult> {
     throw new Error('The server could not be reached. Check your connection and try again.');
   });
   const answer = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(answer.error ?? 'The bill could not be read. Please try again.');
+  if (!response.ok) {
+    // Vercel's own limit answers without our message.
+    const busy = response.status === 429 && 'You have read many bills in a short time. Please try again in 10 minutes.';
+    throw new Error(answer.error || busy || 'The bill could not be read. Please try again.');
+  }
   return answer;
 }
 
