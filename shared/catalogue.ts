@@ -1,0 +1,30 @@
+export type Product = { code: string; name: string };
+
+/** A made-up shop's product list. */
+export const catalogue: Product[] = [
+  { code: 'MOB-101', name: 'Tempered Glass Galaxy A15' },
+  { code: 'MOB-102', name: 'Tempered Glass Galaxy A16' },
+  { code: 'MOB-103', name: 'Tempered Glass iPhone 13' },
+  { code: 'MOB-110', name: 'USB-C Cable 1m' },
+  { code: 'MOB-111', name: 'USB-C Cable 2m' },
+  { code: 'MOB-120', name: 'Wall Charger 25W' },
+  { code: 'MOB-121', name: 'Wall Charger 45W' },
+  { code: 'MOB-130', name: 'Silicone Back Cover Galaxy A15' },
+  { code: 'MOB-140', name: 'Wired Handsfree 3.5mm' },
+  { code: 'MOB-150', name: 'Power Bank 10000mAh' },
+  { code: 'GRO-201', name: 'Basmati Rice 5kg' },
+  { code: 'GRO-202', name: 'Basmati Rice 10kg' },
+  { code: 'GRO-210', name: 'Cooking Oil 1 Litre' },
+  { code: 'GRO-211', name: 'Cooking Oil 5 Litre' },
+  { code: 'GRO-220', name: 'White Sugar 1kg' },
+  { code: 'GRO-230', name: 'Black Tea 475g' },
+  { code: 'GRO-240', name: 'Red Chilli Powder 200g' },
+  { code: 'GRO-250', name: 'Wheat Flour 10kg' },
+  { code: 'HRD-301', name: 'Paint Brush 2 inch' },
+  { code: 'HRD-302', name: 'Paint Brush 4 inch' },
+  { code: 'HRD-310', name: 'PVC Pipe 1 inch' },
+  { code: 'HRD-320', name: 'Steel Nails 2 inch 1kg' },
+  { code: 'HRD-330', name: 'LED Bulb 12W' },
+  { code: 'HRD-331', name: 'LED Bulb 18W' },
+  { code: 'HRD-340', name: 'Extension Board 4 Socket' },
+];

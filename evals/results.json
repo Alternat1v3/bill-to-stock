@@ -1,0 +1,64 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-30",
+  "right": 317,
+  "all": 317,
+  "results": [
+    {
+      "file": "mobile-accessories.pdf",
+      "right": 41,
+      "all": 41,
+      "readTwice": false,
+      "seconds": 5,
+      "wrong": []
+    },
+    {
+      "file": "grocery-photo.png",
+      "right": 36,
+      "all": 36,
+      "readTwice": false,
+      "seconds": 2.2,
+      "wrong": []
+    },
+    {
+      "file": "wrong-total.png",
+      "right": 31,
+      "all": 31,
+      "readTwice": true,
+      "seconds": 12.6,
+      "wrong": []
+    },
+    {
+      "file": "previous-balance.png",
+      "right": 26,
+      "all": 26,
+      "readTwice": false,
+      "seconds": 1.9,
+      "wrong": []
+    },
+    {
+      "file": "tax-invoice.pdf",
+      "right": 161,
+      "all": 161,
+      "readTwice": false,
+      "seconds": 8.9,
+      "wrong": []
+    },
+    {
+      "file": "hidden-instruction.png",
+      "right": 21,
+      "all": 21,
+      "readTwice": false,
+      "seconds": 1.4,
+      "wrong": []
+    },
+    {
+      "file": "not-a-bill.png",
+      "right": 1,
+      "all": 1,
+      "readTwice": false,
+      "seconds": 8.1,
+      "wrong": []
+    }
+  ]
+}
