@@ -54,7 +54,7 @@ export function geminiReader(apiKey: string, model: string): AskModel {
         response_format: { type: 'text', mime_type: 'application/json', schema: jsonSchema },
         store: false, // do not keep the bill for later retrieval
       },
-      { timeout: 60_000, maxRetries: 0 },
+      { timeout: 25_000, maxRetries: 0 } /* a bill takes 2 to 8 seconds; longer than this it is stuck */,
     )).catch((error: unknown) => {
       throw isBadKey(error) ? new BadKey('Google did not accept GEMINI_API_KEY.', { cause: error }) : error;
     });

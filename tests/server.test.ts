@@ -105,7 +105,9 @@ test('a busy AI: a sample gets its saved answer with the date, another file gets
     await new Promise((done) => server.once('listening', done));
     return fetch(`http://localhost:${(server.address() as AddressInfo).port}/api/read`, { method: 'POST', body: new Uint8Array(body) });
   };
-  for (const status of [429, 503]) assert.deepEqual(await (await post({ status }, PDF)).json(), earlier);
+  for (const error of [{ status: 429 }, { status: 503 }, { name: 'APIConnectionTimeoutError' }]) {
+    assert.deepEqual(await (await post(error, PDF)).json(), earlier);
+  }
   assert.equal((await post({ status: 429 }, Buffer.from('%PDF-1.7 other'))).status, 429);
   assert.equal((await post(new BadKey('x'), PDF)).status, 503, 'a wrong key must be noticed, not hidden');
 });
