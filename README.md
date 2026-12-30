@@ -3,6 +3,8 @@
 Reads a supplier's bill from a photo or a PDF, checks the arithmetic, matches the items to the
 shop's own products, and gives a stock list to import.
 
+**Try it: [bill-to-stock.vercel.app](https://bill-to-stock.vercel.app)** (seven made-up bills are ready to click)
+
 ![A bill with a mistake: line 2 and the total do not add up](docs/screenshot.png)
 
 I make billing software for shops. Typing in a supplier's bill by hand is slow, and one wrong
