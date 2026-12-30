@@ -5,6 +5,7 @@
     "module": "ESNext",
     "moduleResolution": "bundler",
     "types": ["node", "vite/client"],
+    "resolveJsonModule": true,
     "jsx": "react-jsx",
     "strict": true,
     "noUnusedLocals": true,
@@ -16,5 +17,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["shared", "server", "src", "samples", "evals", "tests", "vite.config.ts"]
+  "include": ["api", "shared", "server", "src", "samples", "evals", "tests", "vite.config.ts"]
 }

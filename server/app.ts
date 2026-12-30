@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import express from 'express';
 import type { NextFunction, Request, Response } from 'express';
 import type { ReadResult } from '../shared/bill.ts';
@@ -45,9 +46,17 @@ function explain(error: unknown): { status: number; message: string } {
   return { status: 502, message: 'The AI service did not answer. Please try again.' };
 }
 
-type Options = { ask: AskModel | null; model: string; perHour?: number };
+export const fingerprint = (data: Buffer) => createHash('sha256').update(data).digest('hex');
 
-export function createApp({ ask, model, perHour = 12 }: Options) {
+type Options = {
+  ask: AskModel | null;
+  model: string;
+  perHour?: number;
+  /** Real answers from an earlier run, by the fingerprint of the file. Used only when the AI is not available. */
+  saved?: Record<string, ReadResult>;
+};
+
+export function createApp({ ask, model, perHour = 12, saved = {} }: Options) {
   const app = express();
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
@@ -68,7 +77,16 @@ export function createApp({ ask, model, perHour = 12 }: Options) {
       return;
     }
     const start = performance.now();
-    const read = await readBill({ data, mimeType }, ask);
+    const read = await readBill({ data, mimeType }, ask).catch((error: unknown) => {
+      const earlier = saved[fingerprint(data)];
+      if (!earlier || error instanceof BadKey) throw error;
+      console.warn('Used the saved answer after:', error instanceof Error ? error.message : error);
+      return earlier;
+    });
+    if ('savedOn' in read) {
+      res.json(read);
+      return;
+    }
     const seconds = Math.round((performance.now() - start) / 100) / 10;
     res.json({ ...read, model, seconds } satisfies ReadResult);
   });

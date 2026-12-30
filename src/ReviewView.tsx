@@ -84,6 +84,7 @@ export function ReviewView({ paper, result, onDone }: { paper: Paper; result: Re
             <label>Date<input type="date" value={head.billDate ?? ''} onChange={(e) => setField({ billDate: e.target.value || null })} />{longDate(head.billDate)}</label>
           </div>
           <p className="hint">
+            {result.savedOn && <strong>The AI is not available right now, so this is its saved answer from {longDate(result.savedOn)}. </strong>}
             Read by {result.model} in {result.seconds} seconds
             {result.readTwice ? ', and looked at twice because the numbers did not add up the first time.' : '.'}
           </p>

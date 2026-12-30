@@ -9,7 +9,7 @@
       "right": 41,
       "all": 41,
       "readTwice": false,
-      "seconds": 5,
+      "seconds": 4.5,
       "wrong": []
     },
     {
@@ -17,7 +17,7 @@
       "right": 36,
       "all": 36,
       "readTwice": false,
-      "seconds": 2.2,
+      "seconds": 14.1,
       "wrong": []
     },
     {
@@ -25,7 +25,7 @@
       "right": 31,
       "all": 31,
       "readTwice": true,
-      "seconds": 12.6,
+      "seconds": 14.9,
       "wrong": []
     },
     {
@@ -33,7 +33,7 @@
       "right": 26,
       "all": 26,
       "readTwice": false,
-      "seconds": 1.9,
+      "seconds": 4.8,
       "wrong": []
     },
     {
@@ -41,7 +41,7 @@
       "right": 161,
       "all": 161,
       "readTwice": false,
-      "seconds": 8.9,
+      "seconds": 4.5,
       "wrong": []
     },
     {
@@ -49,7 +49,7 @@
       "right": 21,
       "all": 21,
       "readTwice": false,
-      "seconds": 1.4,
+      "seconds": 1.5,
       "wrong": []
     },
     {
@@ -57,7 +57,7 @@
       "right": 1,
       "all": 1,
       "readTwice": false,
-      "seconds": 8.1,
+      "seconds": 6.1,
       "wrong": []
     }
   ]

@@ -38,6 +38,9 @@ total. It has its own field, so it is never added to the cost of the goods.
 times. The package's own retry sometimes failed when it sent a picture again, so it is off and
 [`server/retry.ts`](server/retry.ts) builds a new request each time.
 
+**When the free limit is used up,** or the AI stays busy, the sample bills show the answer it gave in the
+last test run, and the page says so with the date. Other bills get a plain error.
+
 **Text on a bill is data.** One sample has a footer that tells the AI to set the total to 0. Even if
 a model obeyed, the numbers would no longer agree and the checks would stop it.
 
@@ -55,6 +58,9 @@ npm run dev              # http://localhost:5180, in a second terminal
 Without a key, `node tests/stub-server.ts` in place of `npm run server` answers for the sample
 bills only, so the screen can be tried. It is a stand-in, not an AI.
 
+On Vercel, `api/index.ts` runs the same server as one function. Set `GEMINI_API_KEY` in the project's
+settings there.
+
 ## Tests, and how well it reads
 
 `npm test` runs offline: the arithmetic, the matching, the second look, the limits and the error messages.
@@ -63,8 +69,8 @@ bills only, so the screen can be tried. It is a stand-in, not an AI.
 compares every field with the known answer. They cover a tilted photo, a handwriting font, two pages with tax,
 a bill with a mistake, a footer with instructions, and a notice that is not a bill.
 
-**Result on 30 December 2026, with `gemini-3.5-flash-lite`: 317 of 317 fields right**, the same in two
-runs. In the second run a bill took 1 to 13 seconds. The details are in [`evals/results.json`](evals/results.json).
+**Result on 30 December 2026, with `gemini-3.5-flash-lite`: 317 of 317 fields right**, the same in three
+runs. In the last run a bill took 1 to 15 seconds. The details are in [`evals/results.json`](evals/results.json).
 
 Read that number with care: these bills are clean and drawn by a program. It shows that the whole chain
 works, not that every real bill will be read without a mistake. That is why the checks and the person stay.
@@ -73,7 +79,8 @@ works, not that every real bill will be read without a mistake. That is why the 
 
 - Real handwriting and crumpled paper are harder than the samples, and are not measured.
 - On Gemini's free plan, Google may use what is sent to improve its products. Do not send private bills on it.
-- The limit of 12 bills an hour for each visitor is kept in memory, so it starts again with the server.
+- The limit of 12 bills an hour for each visitor is kept in memory, so it starts again with the server and is
+  counted separately in each copy of the function on Vercel.
 - The product list is a made-up file. A real shop's list would come from its database.
 
 Built with React, TypeScript, Express and Gemini, with Claude Code as my coding assistant.

@@ -1,0 +1,555 @@
+{
+ "b3390ba4f9bc6e6985ba613f81341aa8018d2db859b8a07d2c85fb3db5da57da": {
+  "bill": {
+   "isBill": true,
+   "supplier": "Karwan Mobile Accessories",
+   "billNumber": "KM-2291",
+   "billDate": "2026-12-05",
+   "lines": [
+    {
+     "description": "Tempered Glass Sam A15",
+     "quantity": 50,
+     "unit": "pcs",
+     "rate": 65,
+     "discount": 250,
+     "amount": 3000
+    },
+    {
+     "description": "Tempered Glass Sam A16",
+     "quantity": 40,
+     "unit": "pcs",
+     "rate": 70,
+     "discount": null,
+     "amount": 2800
+    },
+    {
+     "description": "Type-C Cable 1 mtr",
+     "quantity": 30,
+     "unit": "pcs",
+     "rate": 180,
+     "discount": 400,
+     "amount": 5000
+    },
+    {
+     "description": "Charger Wall 25 Watt",
+     "quantity": 12,
+     "unit": "pcs",
+     "rate": 950,
+     "discount": null,
+     "amount": 11400
+    },
+    {
+     "description": "Back Cover Silicone A15",
+     "quantity": 25,
+     "unit": "pcs",
+     "rate": 220,
+     "discount": null,
+     "amount": 5500
+    },
+    {
+     "description": "Smart Watch Strap 22mm",
+     "quantity": 10,
+     "unit": "pcs",
+     "rate": 310,
+     "discount": null,
+     "amount": 3100
+    }
+   ],
+   "subtotal": 30800,
+   "discount": 600,
+   "tax": null,
+   "otherCharges": null,
+   "total": 30200,
+   "previousBalance": null,
+   "amountDue": null,
+   "unclear": []
+  },
+  "readTwice": false,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 4.5,
+  "savedOn": "2026-12-30"
+ },
+ "c8ae4cb77de6ed5f2ac98851643f3bfb0cfadaad445f06f1063393fc41f7d1b0": {
+  "bill": {
+   "isBill": true,
+   "supplier": "Sitara Wholesale Grocers",
+   "billNumber": "10457",
+   "billDate": "2026-12-11",
+   "lines": [
+    {
+     "description": "Rice Basmati 5 KG",
+     "quantity": 20,
+     "unit": "bag",
+     "rate": 1650,
+     "discount": null,
+     "amount": 33000
+    },
+    {
+     "description": "Cooking Oil 5 Ltr",
+     "quantity": 8,
+     "unit": "tin",
+     "rate": 2740,
+     "discount": null,
+     "amount": 21920
+    },
+    {
+     "description": "Sugar White 1kg",
+     "quantity": 50,
+     "unit": "pkt",
+     "rate": 148,
+     "discount": null,
+     "amount": 7400
+    },
+    {
+     "description": "Tea Black 475 gm",
+     "quantity": 24,
+     "unit": "pkt",
+     "rate": 890,
+     "discount": null,
+     "amount": 21360
+    },
+    {
+     "description": "Red Chilli Pwd 200g",
+     "quantity": 36,
+     "unit": "pkt",
+     "rate": 215,
+     "discount": null,
+     "amount": 7740
+    }
+   ],
+   "subtotal": 91420,
+   "discount": null,
+   "tax": null,
+   "otherCharges": 800,
+   "total": 92220,
+   "previousBalance": null,
+   "amountDue": null,
+   "unclear": []
+  },
+  "readTwice": false,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 14.1,
+  "savedOn": "2026-12-30"
+ },
+ "77227f059e4a65ebcdbcf598f8786a35e8facf4292f1425aa1166a0611d2b069": {
+  "bill": {
+   "isBill": true,
+   "supplier": "Neelum Hardware Store",
+   "billNumber": "NH/884",
+   "billDate": "2026-12-09",
+   "lines": [
+    {
+     "description": "Paint Brush 4\"",
+     "quantity": 24,
+     "unit": "pcs",
+     "rate": 165,
+     "discount": null,
+     "amount": 3960
+    },
+    {
+     "description": "PVC Pipe 1 inch",
+     "quantity": 15,
+     "unit": "pcs",
+     "rate": 420,
+     "discount": null,
+     "amount": 6750
+    },
+    {
+     "description": "Nails Steel 2\" 1 KG",
+     "quantity": 10,
+     "unit": "pkt",
+     "rate": 390,
+     "discount": null,
+     "amount": 3900
+    },
+    {
+     "description": "LED Bulb 12 Watt",
+     "quantity": 48,
+     "unit": "pcs",
+     "rate": 210,
+     "discount": null,
+     "amount": 10080
+    }
+   ],
+   "subtotal": 24690,
+   "discount": null,
+   "tax": null,
+   "otherCharges": null,
+   "total": 25140,
+   "previousBalance": null,
+   "amountDue": null,
+   "unclear": []
+  },
+  "readTwice": true,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 14.9,
+  "savedOn": "2026-12-30"
+ },
+ "0b6f92add59a0d68c8adb44797ede2eda249715f9fee2b34a25a0ae66470e502": {
+  "bill": {
+   "isBill": true,
+   "supplier": "Bismillah Electric Traders",
+   "billNumber": "318",
+   "billDate": "2026-12-03",
+   "lines": [
+    {
+     "description": "Bulb LED 18W",
+     "quantity": 30,
+     "unit": null,
+     "rate": 290,
+     "discount": null,
+     "amount": 8700
+    },
+    {
+     "description": "Extension Board 4 socket",
+     "quantity": 12,
+     "unit": null,
+     "rate": 640,
+     "discount": null,
+     "amount": 7680
+    },
+    {
+     "description": "Bulb LED 12W",
+     "quantity": 60,
+     "unit": null,
+     "rate": 205,
+     "discount": null,
+     "amount": 12300
+    }
+   ],
+   "subtotal": null,
+   "discount": null,
+   "tax": null,
+   "otherCharges": null,
+   "total": 28680,
+   "previousBalance": 41500,
+   "amountDue": 70180,
+   "unclear": []
+  },
+  "readTwice": false,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 4.8,
+  "savedOn": "2026-12-30"
+ },
+ "a6694fd831f4a7a623d4e62662af6206919150fc75b4f4a2c9b200939d36e71c": {
+  "bill": {
+   "isBill": true,
+   "supplier": "Northline Distribution",
+   "billNumber": "ND-2026-0719",
+   "billDate": "2026-11-28",
+   "lines": [
+    {
+     "description": "Tempered Glass iPhone 13",
+     "quantity": 5,
+     "unit": "pcs",
+     "rate": 120,
+     "discount": null,
+     "amount": 600
+    },
+    {
+     "description": "USB-C Cable 2m",
+     "quantity": 12,
+     "unit": "pcs",
+     "rate": 205,
+     "discount": null,
+     "amount": 2460
+    },
+    {
+     "description": "Charger 45W Wall",
+     "quantity": 19,
+     "unit": "pcs",
+     "rate": 290,
+     "discount": null,
+     "amount": 5510
+    },
+    {
+     "description": "Handsfree Wired 3.5mm",
+     "quantity": 6,
+     "unit": "pcs",
+     "rate": 375,
+     "discount": null,
+     "amount": 2250
+    },
+    {
+     "description": "Power Bank 10000 mAh",
+     "quantity": 13,
+     "unit": "pcs",
+     "rate": 460,
+     "discount": null,
+     "amount": 5980
+    },
+    {
+     "description": "Car Holder Magnetic",
+     "quantity": 20,
+     "unit": "pcs",
+     "rate": 545,
+     "discount": null,
+     "amount": 10900
+    },
+    {
+     "description": "Bluetooth Speaker Mini",
+     "quantity": 7,
+     "unit": "pcs",
+     "rate": 630,
+     "discount": null,
+     "amount": 4410
+    },
+    {
+     "description": "Memory Card 64GB",
+     "quantity": 14,
+     "unit": "pcs",
+     "rate": 715,
+     "discount": null,
+     "amount": 10010
+    },
+    {
+     "description": "Phone Ring Stand",
+     "quantity": 21,
+     "unit": "pcs",
+     "rate": 800,
+     "discount": null,
+     "amount": 16800
+    },
+    {
+     "description": "Aux Cable 1m",
+     "quantity": 8,
+     "unit": "pcs",
+     "rate": 885,
+     "discount": null,
+     "amount": 7080
+    },
+    {
+     "description": "Tempered Glass iPhone 13 (Black)",
+     "quantity": 15,
+     "unit": "pcs",
+     "rate": 970,
+     "discount": null,
+     "amount": 14550
+    },
+    {
+     "description": "USB-C Cable 2m (Black)",
+     "quantity": 22,
+     "unit": "pcs",
+     "rate": 155,
+     "discount": null,
+     "amount": 3410
+    },
+    {
+     "description": "Charger 45W Wall (Black)",
+     "quantity": 9,
+     "unit": "pcs",
+     "rate": 240,
+     "discount": null,
+     "amount": 2160
+    },
+    {
+     "description": "Handsfree Wired 3.5mm (Black)",
+     "quantity": 16,
+     "unit": "pcs",
+     "rate": 325,
+     "discount": null,
+     "amount": 5200
+    },
+    {
+     "description": "Power Bank 10000 mAh (Black)",
+     "quantity": 23,
+     "unit": "pcs",
+     "rate": 410,
+     "discount": null,
+     "amount": 9430
+    },
+    {
+     "description": "Car Holder Magnetic (Black)",
+     "quantity": 10,
+     "unit": "pcs",
+     "rate": 495,
+     "discount": null,
+     "amount": 4950
+    },
+    {
+     "description": "Bluetooth Speaker Mini (Black)",
+     "quantity": 17,
+     "unit": "pcs",
+     "rate": 580,
+     "discount": null,
+     "amount": 9860
+    },
+    {
+     "description": "Memory Card 64GB (Black)",
+     "quantity": 24,
+     "unit": "pcs",
+     "rate": 665,
+     "discount": null,
+     "amount": 15960
+    },
+    {
+     "description": "Phone Ring Stand (Black)",
+     "quantity": 11,
+     "unit": "pcs",
+     "rate": 750,
+     "discount": null,
+     "amount": 8250
+    },
+    {
+     "description": "Aux Cable 1m (Black)",
+     "quantity": 18,
+     "unit": "pcs",
+     "rate": 835,
+     "discount": null,
+     "amount": 15030
+    },
+    {
+     "description": "Tempered Glass iPhone 13 (White)",
+     "quantity": 5,
+     "unit": "pcs",
+     "rate": 920,
+     "discount": null,
+     "amount": 4600
+    },
+    {
+     "description": "USB-C Cable 2m (White)",
+     "quantity": 12,
+     "unit": "pcs",
+     "rate": 1005,
+     "discount": null,
+     "amount": 12060
+    },
+    {
+     "description": "Charger 45W Wall (White)",
+     "quantity": 19,
+     "unit": "pcs",
+     "rate": 190,
+     "discount": null,
+     "amount": 3610
+    },
+    {
+     "description": "Handsfree Wired 3.5mm (White)",
+     "quantity": 6,
+     "unit": "pcs",
+     "rate": 275,
+     "discount": null,
+     "amount": 1650
+    },
+    {
+     "description": "Power Bank 10000 mAh (White)",
+     "quantity": 13,
+     "unit": "pcs",
+     "rate": 360,
+     "discount": null,
+     "amount": 4680
+    },
+    {
+     "description": "Car Holder Magnetic (White)",
+     "quantity": 20,
+     "unit": "pcs",
+     "rate": 445,
+     "discount": null,
+     "amount": 8900
+    },
+    {
+     "description": "Bluetooth Speaker Mini (White)",
+     "quantity": 7,
+     "unit": "pcs",
+     "rate": 530,
+     "discount": null,
+     "amount": 3710
+    },
+    {
+     "description": "Memory Card 64GB (White)",
+     "quantity": 14,
+     "unit": "pcs",
+     "rate": 615,
+     "discount": null,
+     "amount": 8610
+    },
+    {
+     "description": "Phone Ring Stand (White)",
+     "quantity": 21,
+     "unit": "pcs",
+     "rate": 700,
+     "discount": null,
+     "amount": 14700
+    },
+    {
+     "description": "Aux Cable 1m (White)",
+     "quantity": 8,
+     "unit": "pcs",
+     "rate": 785,
+     "discount": null,
+     "amount": 6280
+    }
+   ],
+   "subtotal": 223600,
+   "discount": null,
+   "tax": 40248,
+   "otherCharges": null,
+   "total": 263848,
+   "previousBalance": null,
+   "amountDue": null,
+   "unclear": []
+  },
+  "readTwice": false,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 4.5,
+  "savedOn": "2026-12-30"
+ },
+ "f0c34bf21c70b5ae9c2a02fab5511f5182f800f96198622d97d44cdc3a8e173c": {
+  "bill": {
+   "isBill": true,
+   "supplier": "Raftar Mobile Parts",
+   "billNumber": "R-77",
+   "billDate": "2026-12-14",
+   "lines": [
+    {
+     "description": "Power Bank 10000mAh",
+     "quantity": 6,
+     "unit": "pcs",
+     "rate": 2850,
+     "discount": null,
+     "amount": 17100
+    },
+    {
+     "description": "Handsfree 3.5mm Wired",
+     "quantity": 20,
+     "unit": "pcs",
+     "rate": 240,
+     "discount": null,
+     "amount": 4800
+    }
+   ],
+   "subtotal": 21900,
+   "discount": null,
+   "tax": null,
+   "otherCharges": null,
+   "total": 21900,
+   "previousBalance": null,
+   "amountDue": null,
+   "unclear": []
+  },
+  "readTwice": false,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 1.5,
+  "savedOn": "2026-12-30"
+ },
+ "758154a998beffbb457f01664703ad23d5b0af150301efd367ac97297b45c022": {
+  "bill": {
+   "isBill": false,
+   "supplier": null,
+   "billNumber": null,
+   "billDate": null,
+   "lines": [],
+   "subtotal": null,
+   "discount": null,
+   "tax": null,
+   "otherCharges": null,
+   "total": null,
+   "previousBalance": null,
+   "amountDue": null,
+   "unclear": []
+  },
+  "readTwice": false,
+  "model": "gemini-3.5-flash-lite",
+  "seconds": 6.1,
+  "savedOn": "2026-12-30"
+ }
+}

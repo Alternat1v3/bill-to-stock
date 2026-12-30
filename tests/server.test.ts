@@ -3,9 +3,9 @@ import type { AddressInfo } from 'node:net';
 import { test } from 'node:test';
 import type { TestContext } from 'node:test';
 import { billSchema } from '../shared/bill.ts';
-import type { Bill } from '../shared/bill.ts';
+import type { Bill, ReadResult } from '../shared/bill.ts';
 import { samples } from '../samples/bills.ts';
-import { createApp } from '../server/app.ts';
+import { createApp, fingerprint } from '../server/app.ts';
 import { BadKey, isBadKey, UnusableAnswer } from '../server/gemini.ts';
 import { readBill } from '../server/reader.ts';
 import type { AskModel } from '../server/reader.ts';
@@ -93,6 +93,21 @@ test('a wrong key is told apart from another refused request', () => {
   assert.equal(isBadKey({ status: 400, body: '{"message": "bad schema"}' }), false);
   assert.equal(isBadKey({ status: 403 }), true);
   assert.equal(isBadKey(new Error('offline')), false);
+});
+
+test('a busy AI: a sample gets its saved answer with the date, another file gets the error', async (t) => {
+  t.mock.method(console, 'warn', () => {});
+  t.mock.method(console, 'error', () => {});
+  const earlier: ReadResult = { bill: good, readTwice: false, model: 'm', seconds: 2, savedOn: '2026-12-30' };
+  const post = async (error: unknown, body: Buffer) => {
+    const server = createApp({ ask: async () => { throw error; }, model: 'm', saved: { [fingerprint(PDF)]: earlier } }).listen(0);
+    t.after(() => server.close());
+    await new Promise((done) => server.once('listening', done));
+    return fetch(`http://localhost:${(server.address() as AddressInfo).port}/api/read`, { method: 'POST', body: new Uint8Array(body) });
+  };
+  for (const status of [429, 503]) assert.deepEqual(await (await post({ status }, PDF)).json(), earlier);
+  assert.equal((await post({ status: 429 }, Buffer.from('%PDF-1.7 other'))).status, 429);
+  assert.equal((await post(new BadKey('x'), PDF)).status, 503, 'a wrong key must be noticed, not hidden');
 });
 
 test('no key and too many bills', async (t) => {

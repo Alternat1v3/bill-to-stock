@@ -34,4 +34,11 @@ export type Line = z.infer<typeof lineSchema>;
 export type Bill = z.infer<typeof billSchema>;
 
 /** What POST /api/read answers. */
-export type ReadResult = { bill: Bill; readTwice: boolean; model: string; seconds: number };
+export type ReadResult = {
+  bill: Bill;
+  readTwice: boolean;
+  model: string;
+  seconds: number;
+  /** Set when the AI was too busy for a sample bill, and this is its answer from an earlier day. */
+  savedOn?: string;
+};
